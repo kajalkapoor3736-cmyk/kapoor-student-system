@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Student Management System</h1>
+<h3 id="count"></h3>
+<button onclick="darkMode()">Dark Mode</button>
+
+<input type="text" id="search" placeholder="Search Student" onkeyup="searchStudent()">
+
+<form id="studentForm">
+    <input type="text" id="name" placeholder="Enter Name" required>
+    <input type="number" id="marks" placeholder="Enter Marks" required>
+    <button type="submit">Add Student</button>
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Marks</th>
+            <th>Grade</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody id="studentList"></tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
